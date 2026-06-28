@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    background-color: darkblue;
+    color: white;
+    padding: 7px;
+    text-align: center;
+}
+
+.points {
+    display: flex;
+    gap: 70px;
+    font-size: 30px;
+    text-align: center;
+    margin-top: 150px;
+    align-items: center;
+    justify-content: center;
+}
+
+#User-score {
+    font-size: 40px;
+}
+
+#Comp-score {
+    font-size: 40px;
+}
+
+.head-of-winner-line {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#winner-line {
+    background-color: navy;
+    color: white;
+    font-size: xx-large;
+    padding: 10px;
+    text-align: center;
+    margin-top: 50px;
+    border: 5px solid black;
+    border-radius: 20px;
+    display: inline;
+}
+
+.images {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 70px;
+    margin-top: 100px;
+}
+
+#Gameimg {
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    cursor: pointer;
+    object-fit: cover;
+}
+
+#Gameimg:hover {
+    height: 160px;
+    width: 160px;
+    object-fit: cover;
+}
+
+#paragraph-bottom-image {
+    font-size: 35px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+@media (max-width: 412px) {
+
+    h1 {
+        font-size: 1.2rem;
+        padding: 8px;
+    }
+
+    .images {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        margin-top: 50px;
+        flex-wrap: wrap;
+    }
+
+    #Gameimg {
+        width: 90px;
+        height: 90px;
+    }
+
+    #Gameimg:hover {
+        height: 95px;
+        width: 95px;
+    }
+
+    #paragraph-bottom-image {
+        font-size: 18px;
+    }
+
+    .points {
+        gap: 25px;
+        font-size: 20px;
+        margin-top: 60px;
+    }
+
+    #User-score,
+    #Comp-score {
+        font-size: 30px;
+    }
+
+    #winner-line {
+        font-size: 1rem;
+        padding: 8px 12px;
+        max-width: 90%;
+    }
+}
